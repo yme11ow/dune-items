@@ -18,7 +18,8 @@ public class ModItems {
                     SwordItem.createAttributes(Tiers.DIAMOND, 3, -0.7f)
                 )
             ));
-
+    public static final DeferredItem<Item> SPICE =
+            ITEMS.register("spice", () -> new Item(new Item.Properties()));
     public static void register(IEventBus bus) {
         ITEMS.register(bus);
     }

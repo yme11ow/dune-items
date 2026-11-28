@@ -1,4 +1,8 @@
 {
-  "itemGroup.duneitems.weapons": "Dune Weapons",
-  "item.duneitems.crysknife": "Crysknife"
+
+  "itemGroup.duneitems.weapons": "Dune Combat",
+  "itemGroup.duneitems.resources": "Dune Resources",
+
+  "item.duneitems.crysknife": "Crysknife",
+  "item.duneitems.spice": "Spice"
 }

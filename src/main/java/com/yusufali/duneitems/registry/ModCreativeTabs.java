@@ -21,7 +21,14 @@ public class ModCreativeTabs {
                         output.accept(ModItems.CRYSKNIFE.get());
                     })
                     .build());
-
+    public static final DeferredHolder<CreativeModeTab, CreativeModeTab> RESOURCES = TABS.register("resources",
+            () -> CreativeModeTab.builder()
+                    .title(Component.translatable("itemGroup.duneitems.resources"))
+                    .icon(() -> ModItems.SPICE.get().getDefaultInstance())
+                    .displayItems((params, output) -> {
+                        output.accept(ModItems.SPICE.get());
+                    })
+                    .build());
     public static void register(IEventBus bus) {
         TABS.register(bus);
     }
