@@ -20,6 +20,8 @@ public class ModCreativeTabs {
                     .displayItems((params, output) -> {
                         output.accept(ModItems.CRYSKNIFE.get());
                         output.accept(ModItems.ATREIDES_SWORD.get());
+                        output.accept(ModItems.ATREIDES_KNIFE.get());
+                        output.accept(ModItems.SARDAUKAR_BLADE.get());
                     })
                     .build());
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> RESOURCES = TABS.register("resources",

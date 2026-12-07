@@ -16,6 +16,8 @@ public class ModItemModelProvider extends ItemModelProvider {
     protected void registerModels() {
         handheldItem(ModItems.CRYSKNIFE.get());
         handheldItem(ModItems.ATREIDES_SWORD.get());
+        handheldItem(ModItems.ATREIDES_KNIFE.get());
+        handheldItem(ModItems.SARDAUKAR_BLADE.get());
         basicItem(ModItems.SPICE.get());
     }
 }
