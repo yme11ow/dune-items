@@ -1,6 +1,7 @@
 package com.yusufali.duneitems.datagen;
 
 import com.yusufali.duneitems.DuneItems;
+import com.yusufali.duneitems.registry.ModItems;
 import com.yusufali.duneitems.utils.ModTags;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
@@ -19,5 +20,13 @@ public class ModItemTagProvider extends ItemTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         // tag(ModTags.Items.TRANSFORMABLE_ITEMS);
+        tag(ModTags.Items.ARRAKIS_WEAPONS)
+                .add(ModItems.CRYSKNIFE.get())
+                .add(ModItems.ATREIDES_SWORD.get())
+                .add(ModItems.ATREIDES_KNIFE.get())
+                .add(ModItems.SARDAUKAR_BLADE.get())
+                .add(ModItems.SARDAUKAR_KNIFE.get())
+                .add(ModItems.HARKONNEN_BLADE.get())
+                .add(ModItems.SARDAUKAR_KNIFE.get());
     }
 }

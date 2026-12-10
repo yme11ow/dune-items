@@ -1,10 +1,14 @@
 package com.yusufali.duneitems.item.weapon;
 
+import com.yusufali.duneitems.DuneItems;
+import com.yusufali.duneitems.utils.ModTags;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.Tier;
@@ -13,7 +17,7 @@ import net.minecraft.world.level.Level;
 import org.jetbrains.annotations.NotNull;
 
 public class MeleeWeapon extends SwordItem {
-    private final double doubleHitChance;
+    private double doubleHitChance;
 
     public MeleeWeapon(Tier tier, Properties properties, double doubleHitChance) {
         super(tier, properties);
@@ -22,7 +26,7 @@ public class MeleeWeapon extends SwordItem {
 
     @Override
     public boolean onLeftClickEntity(@NotNull ItemStack stack, Player player, @NotNull Entity target) {
-        if (!player.level().isClientSide && player.getRandom().nextDouble() < doubleHitChance) {
+        if (!player.level().isClientSide && player.getRandom().nextDouble() < getTotalChance(player)) {
             player.getPersistentData().putInt("duneitems_target", target.getId());
             player.getPersistentData().putInt("duneitems_delay", 4);
         }
@@ -49,7 +53,19 @@ public class MeleeWeapon extends SwordItem {
             living.invulnerableTime = 0;
             living.hurt(player.damageSources().playerAttack(player),
                     (float) player.getAttributeValue(Attributes.ATTACK_DAMAGE));
+            DuneItems.LOGGER.info("Second Hit Landed, delay={}", delay);
         }
+    }
+
+    public double getTotalChance(Player player) {
+        ItemStack offhandStack = player.getItemBySlot(EquipmentSlot.OFFHAND);
+        Item offHandWeapon = offhandStack.getItem();
+        double chance = doubleHitChance;
+
+        if(player.getOffhandItem().getItem() instanceof MeleeWeapon offhand) {
+            chance += offhand.doubleHitChance;
+        }
+        return chance;
     }
 
     /*
