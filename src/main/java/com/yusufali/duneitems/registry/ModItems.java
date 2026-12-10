@@ -16,25 +16,43 @@ public class ModItems {
     public static final DeferredItem<SwordItem> CRYSKNIFE =
             ITEMS.register("crysknife", () -> new SwordItem(
                     Tiers.DIAMOND, new Item.Properties().attributes(
-                    SwordItem.createAttributes(Tiers.DIAMOND, 3, -0.7f)
+                    SwordItem.createAttributes(Tiers.DIAMOND, 4, -0.5f)
                 )
             ));
     public static final DeferredItem<SwordItem> ATREIDES_SWORD = // change/balance stats later
             ITEMS.register("atreides_sword", () -> new SwordItem(
                     Tiers.IRON, new Item.Properties().attributes(
-                            SwordItem.createAttributes(Tiers.IRON, 3, -2.5f)
+                            SwordItem.createAttributes(Tiers.IRON, 5, -2.3f)
                 )
             ));
     public static final DeferredItem<SwordItem> ATREIDES_KNIFE =
             ITEMS.register("atreides_knife", ()-> new SwordItem(
                     Tiers.IRON, new Item.Properties().attributes(
-                            SwordItem.createAttributes(Tiers.IRON, 2,-0.7f)
+                            SwordItem.createAttributes(Tiers.IRON, 3,-1.0f)
                     )
             ));
     public static final DeferredItem<SwordItem> SARDAUKAR_BLADE =
             ITEMS.register("sardaukar_blade", () -> new SwordItem(
                     Tiers.IRON, new Item.Properties().attributes(
-                            SwordItem.createAttributes(Tiers.IRON, 2, -2.0f)
+                            SwordItem.createAttributes(Tiers.IRON, 3, -2.0f)
+                )
+            ));
+    public static final DeferredItem<SwordItem> SARDAUKAR_KNIFE =
+            ITEMS.register("sardaukar_knife", () -> new SwordItem(
+                    Tiers.IRON, new Item.Properties().attributes(
+                            SwordItem.createAttributes(Tiers.IRON, 2, -0.7f)
+                )
+            ));
+    public static final DeferredItem<SwordItem> HARKONNEN_BLADE =
+            ITEMS.register("harkonnen_blade", () -> new SwordItem(
+                    Tiers.IRON, new Item.Properties().attributes(
+                            SwordItem.createAttributes(Tiers.IRON, 6, -2.5f)
+                )
+            ));
+    public static final DeferredItem<SwordItem> HARKONNEN_KNIFE =
+            ITEMS.register("harkonnen_knife", () -> new SwordItem(
+                    Tiers.IRON, new Item.Properties().attributes(
+                            SwordItem.createAttributes(Tiers.IRON, 4, -1.0f)
                 )
             ));
     public static final DeferredItem<Item> SPICE =

@@ -4,8 +4,11 @@
   "itemGroup.duneitems.resources": "Dune Resources",
 
   "item.duneitems.crysknife": "Crysknife",
-  "item.duneitems.atreides_sword": "Atreides Sword",
+  "item.duneitems.atreides_sword": "Atreides Blade",
   "item.duneitems.atreides_knife": "Atreides Knife",
   "item.duneitems.sardaukar_blade": "Sardaukar Blade",
+  "item.duneitems.sardaukar_knife": "Sardaukar Knife",
+  "item.duneitems.harkonnen_blade": "Harkonnen Blade",
+  "item.duneitems.harkonnen_knife": "Harkonnen Knife",
   "item.duneitems.spice": "Spice"
 }

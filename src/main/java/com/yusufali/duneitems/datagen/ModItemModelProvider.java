@@ -18,6 +18,9 @@ public class ModItemModelProvider extends ItemModelProvider {
         handheldItem(ModItems.ATREIDES_SWORD.get());
         handheldItem(ModItems.ATREIDES_KNIFE.get());
         handheldItem(ModItems.SARDAUKAR_BLADE.get());
+        handheldItem(ModItems.SARDAUKAR_KNIFE.get());
+        handheldItem(ModItems.HARKONNEN_BLADE.get());
+        handheldItem(ModItems.HARKONNEN_KNIFE.get());
         basicItem(ModItems.SPICE.get());
     }
 }
