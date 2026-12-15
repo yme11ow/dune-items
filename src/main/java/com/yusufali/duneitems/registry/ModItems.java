@@ -1,8 +1,10 @@
 package com.yusufali.duneitems.registry;
 
 import com.yusufali.duneitems.DuneItems;
+import com.yusufali.duneitems.item.ModArmorMaterials;
 import com.yusufali.duneitems.item.weapon.Knife;
 import com.yusufali.duneitems.item.weapon.MeleeWeapon;
+import net.minecraft.world.item.ArmorItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.SwordItem;
 import net.minecraft.world.item.Tiers;
@@ -59,6 +61,20 @@ public class ModItems {
             ));
     public static final DeferredItem<Item> SPICE =
             ITEMS.register("spice", () -> new Item(new Item.Properties()));
+
+    public static final DeferredItem<ArmorItem> ATREIDES_HELMET =
+            ITEMS.register("atreides_helmet", () -> new ArmorItem(ModArmorMaterials.ATREIDES_ARMOR_MATERIAL, ArmorItem.Type.HELMET,
+                    new Item.Properties().durability(ArmorItem.Type.HELMET.getDurability(19))));
+    public static final DeferredItem<ArmorItem> ATREIDES_CHESTPLATE =
+            ITEMS.register("atreides_chestplate", () -> new ArmorItem(ModArmorMaterials.ATREIDES_ARMOR_MATERIAL, ArmorItem.Type.CHESTPLATE,
+                    new Item.Properties().durability(ArmorItem.Type.CHESTPLATE.getDurability(19))));
+    public static final DeferredItem<ArmorItem> ATREIDES_LEGGINGS =
+            ITEMS.register("atreides_leggings", () -> new ArmorItem(ModArmorMaterials.ATREIDES_ARMOR_MATERIAL, ArmorItem.Type.LEGGINGS,
+                    new Item.Properties().durability(ArmorItem.Type.LEGGINGS.getDurability(19))));
+    public static final DeferredItem<ArmorItem> ATREIDES_BOOTS =
+            ITEMS.register("atreides_boots", () -> new ArmorItem(ModArmorMaterials.ATREIDES_ARMOR_MATERIAL, ArmorItem.Type.BOOTS,
+                    new Item.Properties().durability(ArmorItem.Type.BOOTS.getDurability(19))));
+
     public static void register(IEventBus bus) {
         ITEMS.register(bus);
     }

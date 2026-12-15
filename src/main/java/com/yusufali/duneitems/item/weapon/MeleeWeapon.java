@@ -1,7 +1,6 @@
 package com.yusufali.duneitems.item.weapon;
 
 import com.yusufali.duneitems.DuneItems;
-import com.yusufali.duneitems.utils.ModTags;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.Entity;
@@ -53,7 +52,7 @@ public class MeleeWeapon extends SwordItem {
             living.invulnerableTime = 0;
             living.hurt(player.damageSources().playerAttack(player),
                     (float) player.getAttributeValue(Attributes.ATTACK_DAMAGE));
-            DuneItems.LOGGER.info("Second Hit Landed, delay={}", delay);
+            // DuneItems.LOGGER.info("Second Hit Landed, delay={}", delay);
         }
     }
 
