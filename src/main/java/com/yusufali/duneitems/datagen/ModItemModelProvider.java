@@ -22,5 +22,10 @@ public class ModItemModelProvider extends ItemModelProvider {
         handheldItem(ModItems.HARKONNEN_BLADE.get());
         handheldItem(ModItems.HARKONNEN_KNIFE.get());
         basicItem(ModItems.SPICE.get());
+
+        basicItem(ModItems.ATREIDES_HELMET.get());
+        basicItem(ModItems.ATREIDES_CHESTPLATE.get());
+        basicItem(ModItems.ATREIDES_LEGGINGS.get());
+        basicItem(ModItems.ATREIDES_BOOTS.get());
     }
 }
